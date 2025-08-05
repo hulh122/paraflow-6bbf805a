@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.css";
+
+/* App specific styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans GB", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", sans-serif;
+  line-height: 1.4;
+  background-color: #080B14;
+  color: #E5E7EB;
+}
+
+/* Soulflow Custom Styles */
+.active-tab {
+  border-bottom-color: rgba(110, 231, 183, 1); 
+  border-bottom-style: solid; 
+  border-bottom-width: 2px;
+}
+
+.glowing-text {
+  text-shadow: 0 0 10px rgba(110, 231, 183, 0.5);
+}
+
+.slider-thumb {
+  background-color: rgba(110, 231, 183, 1); 
+  width: 16px; 
+  height: 16px; 
+  border-radius: 50%;
+}
+
+.dial-inner {
+  background-color: rgba(26, 32, 44, 0.8); 
+  backdrop-filter: blur(5px);
+}
+
+.product-rating {
+  color: rgba(110, 231, 183, 1);
+}
+
+.gradient-pulse {
+  background-image: linear-gradient(to right, rgba(90, 44, 135, 1), rgba(48, 157, 159, 1));
+}
+
+.waveform {
+  display: flex; 
+  align-items: center; 
+  gap: 2px; 
+  height: 40px;
+}
+
+.waveform-bar {
+  background-image: linear-gradient(to bottom, rgba(110, 231, 183, 1), rgba(69, 104, 141, 1)); 
+  width: 3px; 
+  height: 100%; 
+  border-radius: 1px;
+}
+
+.slider-track {
+  background-image: linear-gradient(to right, rgba(90, 44, 135, 1), rgba(48, 157, 159, 1)); 
+  height: 4px; 
+  border-radius: 2px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.toggle-active {
+  background-image: linear-gradient(to right, rgba(90, 44, 135, 1), rgba(48, 157, 159, 1));
+}
+
+.heatmap-active {
+  background-image: linear-gradient(to right bottom, rgba(90, 44, 135, 0.7), rgba(48, 157, 159, 0.4));
+}
+
+.energy-dial {
+  background-image: radial-gradient(circle, rgba(90, 44, 135, 0.9) 0%, rgba(48, 157, 159, 0.9) 100%); 
+  box-shadow: 0 0 20px rgba(110, 231, 183, 0.3);
+}
+
+.toggle-active .toggle-circle {
+  background-color: rgba(110, 231, 183, 1); 
+  transform: translateX(18px);
+}
+
+.heatmap-calm {
+  background-image: linear-gradient(to right bottom, rgba(90, 44, 135, 0.4), rgba(48, 157, 159, 0.2));
+}
+
+.toggle-bg {
+  background-color: rgba(26, 32, 44, 0.8);
+}
+
+.particle-animation {
+  overflow: hidden; 
+  position: absolute; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  z-index: 1;
+}
+
+.toggle-circle {
+  background-color: rgba(229, 231, 235, 1); 
+  transform: translateX(0);
+}
+
+.product-detail-overlay {
+  overflow-y: auto; 
+  background-color: rgba(8, 11, 20, 0.9); 
+  display: none; 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  z-index: 50;
+}
+
+.glass-card {
+  background-color: rgba(26, 32, 44, 0.7); 
+  backdrop-filter: blur(10px); 
+  border: 1px solid rgba(26, 32, 44, 0.3);
+}
+
+.kanji-animation {
+  position: relative; 
+  z-index: 2;
+}
+
+.gradient-bg {
+  background-image: linear-gradient(to right, rgba(90, 44, 135, 1), rgba(48, 157, 159, 1));
+}
